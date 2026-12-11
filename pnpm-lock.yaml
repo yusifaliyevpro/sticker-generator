@@ -171,8 +171,8 @@ importers:
   .:
     dependencies:
       canvas:
-        specifier: 3.2.4
-        version: 3.2.4
+        specifier: 3.2.5
+        version: 3.2.5
       emoji-db:
         specifier: 16.0.1
         version: 16.0.1
@@ -180,8 +180,8 @@ importers:
         specifier: 5.3.0
         version: 5.3.0
       lru-cache:
-        specifier: 11.5.4
-        version: 11.5.4
+        specifier: 11.6.0
+        version: 11.6.0
       morgan:
         specifier: 1.12.1
         version: 1.12.1
@@ -814,8 +814,8 @@ packages:
     resolution: {integrity: sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg==}
     engines: {node: '>= 0.4'}
 
-  canvas@3.2.4:
-    resolution: {integrity: sha512-SPB2AJmCd31jaF1VQ0nymJKUPwNAg78LVnkWwCDYsA4jcEHnmo2VCU3isAmhUiurJpW13K3KmJxlLi+K9yvUDA==}
+  canvas@3.2.5:
+    resolution: {integrity: sha512-29wkEs6kyjECzDHL/wX+aAnuA6HXTuqSe8KnYcv+nZQw3q8c6m4hXbaxVFc9GfXU64XUfCsTp5upiTinvY4gVg==}
     engines: {node: ^18.12.0 || >= 20.9.0}
 
   chownr@1.1.4:
@@ -988,8 +988,8 @@ packages:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
 
-  lru-cache@11.5.4:
-    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
+  lru-cache@11.6.0:
+    resolution: {integrity: sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==}
     engines: {node: 20 || >=22}
 
   math-intrinsics@1.1.0:
@@ -1640,7 +1640,7 @@ snapshots:
       call-bind-apply-helpers: 1.0.2
       get-intrinsic: 1.3.0
 
-  canvas@3.2.4:
+  canvas@3.2.5:
     dependencies:
       node-addon-api: 7.1.1
       prebuild-install: 7.1.3
@@ -1811,7 +1811,7 @@ snapshots:
 
   jiti@2.7.0: {}
 
-  lru-cache@11.5.4: {}
+  lru-cache@11.6.0: {}
 
   math-intrinsics@1.1.0: {}
 

@@ -13,10 +13,10 @@
     "check": "greenly"
   },
   "dependencies": {
-    "canvas": "3.2.4",
+    "canvas": "3.2.5",
     "emoji-db": "16.0.1",
     "express": "5.3.0",
-    "lru-cache": "11.5.4",
+    "lru-cache": "11.6.0",
     "morgan": "1.12.1",
     "sharp": "0.35.6",
     "smartcrop-sharp": "2.0.8"
