@@ -202,8 +202,8 @@ importers:
         specifier: 24.19.5
         version: 24.19.5
       greenly:
-        specifier: 1.4.0
-        version: 1.4.0
+        specifier: 1.6.0
+        version: 1.6.0
       oxfmt:
         specifier: 0.83.0
         version: 0.83.0
@@ -947,8 +947,8 @@ packages:
     resolution: {integrity: sha512-ZUKRh6/kUFoAiTAtTYPZJ3hw9wNxx+BIBOijnlG9PnrJsCcSjs1wyyD6vJpaYtgnzDrKYRSqf3OO6Rfa93xsRg==}
     engines: {node: '>= 0.4'}
 
-  greenly@1.4.0:
-    resolution: {integrity: sha512-iQsbYV6+u4J43NayCMEN7edFZZshcXleKB8IMGdVr7xqZeKzUJdd+77CnpEVYBHGuDYfD+QxsaC2pxfGn9bRsg==}
+  greenly@1.6.0:
+    resolution: {integrity: sha512-wL46NJnieMLMiFyIDmdbsnKXUmCaY7dr3OesDGw01BTqvmnk9S61MBZpznobawdGj+Pv+gx64xYWHAG30vHMTw==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
@@ -1777,7 +1777,7 @@ snapshots:
 
   gopd@1.2.0: {}
 
-  greenly@1.4.0:
+  greenly@1.6.0:
     dependencies:
       jiti: 2.7.0
 
